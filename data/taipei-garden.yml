@@ -12,8 +12,8 @@ projects:
   name_zh: 大巨蛋好宿 PASS
   name_en: ''
   detail:
-  - 持大巨蛋演唱會或賽事門票、於週一至週四入住可享九折優惠，含早餐、健身房使用、免費接駁服務及柑仔鋪取用一次。此專案限 Cosmos CLUB 會員可累點，不得與其他優惠併用
-  - 適用條件：限平日、需門票、可累點、需會員、含早餐
+  - 憑大巨蛋演唱會或賽事門票於週一至週四入住，可享官網價九折並附早餐、健身房及免費接駁服務，不得與其他優惠併用
+  - 適用條件：憑票優惠、限平日、含早餐、不可併用、Cosmos CLUB 會員適用
   valid_to: 2026.12.17
   valid_note: 限平日
   booking_url: https://www.book-secure.com/index.php?s=results&property=twtai17118&rate=2026TDPASS&advance=1-days&adults1=2&children1=0&locale=zh_Hant_HK
@@ -25,20 +25,20 @@ projects:
   category: 一般專案
   room: Premier-Double
   meal: buffet Breakfast
-  summary: 持大巨蛋演唱會或賽事門票、於週一至週四入住可享九折優惠，含早餐、健身房使用、免費接駁服務及柑仔鋪取用一次。此專案限Cosmos CLUB會員可累點，不得與其他優惠併用。
+  summary: 憑大巨蛋演唱會或賽事門票於週一至週四入住，可享官網價九折並附早餐、健身房及免費接駁服務，不得與其他優惠併用。
   tags:
+  - 憑票優惠
   - 限平日
-  - 需門票
-  - 可累點
-  - 需會員
   - 含早餐
+  - 不可併用
+  - Cosmos CLUB 會員適用
   image: https://mediastore.hotelcontent.net/677c7df1d25bf26e04c0c139beb53021/79521cdea3eff83/3ed3666c1104ab7915f232218673bc6c.jpg
 - id: 2026-railway
   name_zh: 雙鐵旅遊、低碳同行住房專案
   name_en: ''
   detail:
-  - 持台灣高鐵或台鐵票根入住可享 96 折優惠，含早餐、免費接駁服務及柑仔鋪取用一次，適合搭乘大眾運輸低碳出行的旅客。部分日期（9 月 25–28 日、10 月 9–10 日）不適用
-  - 適用條件：含早餐、憑票根折扣、低碳旅遊、免費接駁
+  - 持台灣高鐵或台鐵票根入住可享 96 折優惠，含早餐及免費接駁至艋舺與西門，不適用於特定日期（2026/9/25–9/28、10/9–10/10）；適合搭乘大眾運輸的低碳旅遊旅客
+  - 適用條件：需票根、含早餐、免費接駁、低碳旅遊、不可併用優惠
   valid_to: 2026.12.18
   valid_note: ''
   booking_url: https://www.book-secure.com/index.php?s=results&property=twtai17118&rate=2026-railway&advance=1-days&adults1=2&children1=0&locale=zh_Hant_HK
@@ -50,12 +50,13 @@ projects:
   category: 環保專案
   room: Luxury-Double
   meal: buffet Breakfast
-  summary: 持台灣高鐵或台鐵票根入住可享96折優惠，含早餐、免費接駁服務及柑仔鋪取用一次，適合搭乘大眾運輸低碳出行的旅客。部分日期（9月25–28日、10月9–10日）不適用。
+  summary: 持台灣高鐵或台鐵票根入住可享96折優惠，含早餐及免費接駁至艋舺與西門，不適用於特定日期（2026/9/25–9/28、10/9–10/10）；適合搭乘大眾運輸的低碳旅遊旅客。
   tags:
+  - 需票根
   - 含早餐
-  - 憑票根折扣
-  - 低碳旅遊
   - 免費接駁
+  - 低碳旅遊
+  - 不可併用優惠
   image: https://mediastore.hotelcontent.net/677c7df1d25bf26e04c0c139beb53021/79521cdea3eff83/f362630efb9961df29ef370e9d05a313.jpg
 - id: 2023-Cosmos-CLUB-Members-Only
   name_zh: Cosmos CLUB 會員專屬禮遇
