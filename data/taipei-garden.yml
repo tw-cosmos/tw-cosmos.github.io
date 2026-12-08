@@ -12,8 +12,8 @@ projects:
   name_zh: 大巨蛋好宿 PASS
   name_en: ''
   detail:
-  - 憑大巨蛋演唱會或賽事門票於週一至週四入住，可享官網價九折並附早餐、健身房及免費接駁服務，不得與其他優惠併用
-  - 適用條件：憑票優惠、限平日、含早餐、不可併用、Cosmos CLUB 會員適用
+  - 憑 2026 年大巨蛋演唱會或賽事門票，僅限週一至週四入住可享 9 折，含早餐及免費接駁、健身房、柑仔鋪等設施；不可與其他優惠併用，支援 Cosmos CLUB 累點，適合平日看表演順道住宿的會員
+  - 適用條件：需門票、限平日、含早餐、可累點、不可併用
   valid_to: 2026.12.17
   valid_note: 限平日
   booking_url: https://www.book-secure.com/index.php?s=results&property=twtai17118&rate=2026TDPASS&advance=1-days&adults1=2&children1=0&locale=zh_Hant_HK
@@ -25,13 +25,13 @@ projects:
   category: 一般專案
   room: Premier-Double
   meal: buffet Breakfast
-  summary: 憑大巨蛋演唱會或賽事門票於週一至週四入住，可享官網價九折並附早餐、健身房及免費接駁服務，不得與其他優惠併用。
+  summary: 憑2026年大巨蛋演唱會或賽事門票，僅限週一至週四入住可享9折，含早餐及免費接駁、健身房、柑仔鋪等設施；不可與其他優惠併用，支援Cosmos CLUB累點，適合平日看表演順道住宿的會員。
   tags:
-  - 憑票優惠
+  - 需門票
   - 限平日
   - 含早餐
+  - 可累點
   - 不可併用
-  - Cosmos CLUB 會員適用
   image: https://mediastore.hotelcontent.net/677c7df1d25bf26e04c0c139beb53021/79521cdea3eff83/3ed3666c1104ab7915f232218673bc6c.jpg
 - id: 2026-railway
   name_zh: 雙鐵旅遊、低碳同行住房專案
