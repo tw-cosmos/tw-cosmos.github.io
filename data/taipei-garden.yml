@@ -37,8 +37,8 @@ projects:
   name_zh: 雙鐵旅遊、低碳同行住房專案
   name_en: ''
   detail:
-  - 持台灣高鐵或台鐵票根入住可享 96 折優惠，含早餐及免費接駁至艋舺與西門，不適用於特定日期（2026/9/25–9/28、10/9–10/10）；適合搭乘大眾運輸的低碳旅遊旅客
-  - 適用條件：需票根、含早餐、免費接駁、低碳旅遊、不可併用優惠
+  - 含隔日早餐及旅艋舺、遊西門免費接駁，持台灣高鐵或台鐵車票票根可額外享 96 折，部分日期不適用且不得與其他優惠合併，有效期至 2026 年 12 月 18 日。適合搭乘大眾運輸前來的旅客
+  - 適用條件：含早餐、雙鐵優惠、免費接駁、不可併用
   valid_to: 2026.12.18
   valid_note: ''
   booking_url: https://www.book-secure.com/index.php?s=results&property=twtai17118&rate=2026-railway&advance=1-days&adults1=2&children1=0&locale=zh_Hant_HK
@@ -50,13 +50,12 @@ projects:
   category: 環保專案
   room: Luxury-Double
   meal: buffet Breakfast
-  summary: 持台灣高鐵或台鐵票根入住可享96折優惠，含早餐及免費接駁至艋舺與西門，不適用於特定日期（2026/9/25–9/28、10/9–10/10）；適合搭乘大眾運輸的低碳旅遊旅客。
+  summary: 含隔日早餐及旅艋舺、遊西門免費接駁，持台灣高鐵或台鐵車票票根可額外享96折，部分日期不適用且不得與其他優惠合併，有效期至2026年12月18日。適合搭乘大眾運輸前來的旅客。
   tags:
-  - 需票根
   - 含早餐
+  - 雙鐵優惠
   - 免費接駁
-  - 低碳旅遊
-  - 不可併用優惠
+  - 不可併用
   image: https://mediastore.hotelcontent.net/677c7df1d25bf26e04c0c139beb53021/79521cdea3eff83/f362630efb9961df29ef370e9d05a313.jpg
 - id: 2023-Cosmos-CLUB-Members-Only
   name_zh: Cosmos CLUB 會員專屬禮遇
@@ -86,8 +85,8 @@ projects:
   name_zh: 尊寵禮遇 Happy Hour 一泊二食住房優惠
   name_en: ''
   detail:
-  - 含自助早餐及 Happy Hour 下午茶（15:00–17:00，依房型人數），春節期間餐飲地點與時段另有調整。適合想享受一泊二食輕奢體驗的旅客
-  - 適用條件：一泊二食、含早餐、贈下午茶、春節調整供餐
+  - 含隔日早餐及 Happy Hour 餐飲（15:00–17:00，春節期間調整地點與時段），入住另享免費接駁、健身房等設施。適合希望兼顧早餐與下午時光用餐體驗的旅客
+  - 適用條件：含早餐、贈 Happy Hour、免費接駁、春節調整供餐
   valid_to: 2027.06.30
   valid_note: ''
   booking_url: https://www.book-secure.com/index.php?s=results&property=twtai17118&rate=2024-Happy-Hour&advance=1-days&adults1=2&children1=0&locale=zh_Hant_HK
@@ -99,19 +98,19 @@ projects:
   category: 享樂專案
   room: Premier-Double
   meal: buffet Breakfast
-  summary: 含自助早餐及Happy Hour下午茶（15:00–17:00，依房型人數），春節期間餐飲地點與時段另有調整。適合想享受一泊二食輕奢體驗的旅客。
+  summary: 含隔日早餐及Happy Hour餐飲（15:00–17:00，春節期間調整地點與時段），入住另享免費接駁、健身房等設施。適合希望兼顧早餐與下午時光用餐體驗的旅客。
   tags:
-  - 一泊二食
   - 含早餐
-  - 贈下午茶
+  - 贈 Happy Hour
+  - 免費接駁
   - 春節調整供餐
   image: https://mediastore.hotelcontent.net/677c7df1d25bf26e04c0c139beb53021/79521cdea3eff83/655bc2ae48133c71f0a29daa8f06a14a.jpg
 - id: Best-Available-Rate
   name_zh: 官網優惠專案（不含早）
   name_en: ''
   detail:
-  - 不含早餐，含免費接駁（旅艋舺、遊西門）、健身房、停車及古蹟紙雕伴手禮，另可現場加購桌遊優惠。適合想探索西門町周邊文化的自由行旅客
-  - 適用條件：不含早餐、含接駁、含停車、贈紀念品
+  - 不含早餐，入住可享旅艋舺、遊西門免費接駁、健身房、柑仔鋪取用及古蹟紙雕贈品，停車位有限不保留，有效期至 2027 年 6 月。適合自行安排餐食、想探索西門艋舺周邊的旅客
+  - 適用條件：不含早餐、贈文創禮、免費接駁、免費停車
   valid_to: 2027.06.30
   valid_note: ''
   booking_url: https://www.book-secure.com/index.php?s=results&property=twtai17118&rate=Best-Available-Rate&advance=1-days&adults1=2&children1=0&locale=zh_Hant_HK
@@ -123,19 +122,19 @@ projects:
   category: 一般專案
   room: Premier-Double
   meal: ''
-  summary: 不含早餐，含免費接駁（旅艋舺、遊西門）、健身房、停車及古蹟紙雕伴手禮，另可現場加購桌遊優惠。適合想探索西門町周邊文化的自由行旅客。
+  summary: 不含早餐，入住可享旅艋舺、遊西門免費接駁、健身房、柑仔鋪取用及古蹟紙雕贈品，停車位有限不保留，有效期至2027年6月。適合自行安排餐食、想探索西門艋舺周邊的旅客。
   tags:
   - 不含早餐
-  - 含接駁
-  - 含停車
-  - 贈紀念品
+  - 贈文創禮
+  - 免費接駁
+  - 免費停車
   image: https://mediastore.hotelcontent.net/677c7df1d25bf26e04c0c139beb53021/79521cdea3eff83/f3fb9a05e4e225781a8262bbcdb799db.jpg
 - id: Best-Available-Rate-With-BF
   name_zh: 官網優惠專案（含早餐）
   name_en: ''
   detail:
-  - 含自助早餐，另享免費接駁（旅艋舺、遊西門）、健身房、停車及古蹟紙雕伴手禮，現場可加購桌遊。適合想輕鬆暢遊西門町並享用早餐的旅客
-  - 適用條件：含早餐、含接駁、含停車、贈紀念品
+  - 含自助早餐，入住可享旅艋舺、遊西門免費接駁、健身房、柑仔鋪取用及古蹟紙雕贈品，停車位有限不保留，有效期至 2027 年 6 月。適合想一次包含早餐並順遊西門艋舺的旅客
+  - 適用條件：含早餐、贈文創禮、免費接駁、免費停車
   valid_to: 2027.06.30
   valid_note: ''
   booking_url: https://www.book-secure.com/index.php?s=results&property=twtai17118&rate=Best-Available-Rate-With-BF&advance=1-days&adults1=2&children1=0&locale=zh_Hant_HK
@@ -147,12 +146,12 @@ projects:
   category: 一般專案
   room: Premier-Double
   meal: buffet Breakfast
-  summary: 含自助早餐，另享免費接駁（旅艋舺、遊西門）、健身房、停車及古蹟紙雕伴手禮，現場可加購桌遊。適合想輕鬆暢遊西門町並享用早餐的旅客。
+  summary: 含自助早餐，入住可享旅艋舺、遊西門免費接駁、健身房、柑仔鋪取用及古蹟紙雕贈品，停車位有限不保留，有效期至2027年6月。適合想一次包含早餐並順遊西門艋舺的旅客。
   tags:
   - 含早餐
-  - 含接駁
-  - 含停車
-  - 贈紀念品
+  - 贈文創禮
+  - 免費接駁
+  - 免費停車
   image: https://mediastore.hotelcontent.net/677c7df1d25bf26e04c0c139beb53021/79521cdea3eff83/5f618c767a9c08f9cbf7cf113773ba0f.jpg
 - id: Love-Our-Environment
   name_zh: 環保愛地球住房優惠（無障礙安心住房國人限定）
