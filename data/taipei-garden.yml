@@ -8,56 +8,6 @@ property:
   price_disclaimer: 本頁不載明房價。房價依入住日期與房型浮動，請以線上訂房頁面即時報價為準。
   data_source: Notion 監控庫
 projects:
-- id: 2026TDPASS
-  name_zh: 大巨蛋好宿 PASS
-  name_en: ''
-  detail:
-  - 持 2026 年大巨蛋演唱會或賽事門票，於週一至週四入住可享官網價九折，含早餐、免費接駁艋舺及西門、柑仔鋪取用一次，不得與其他優惠併用。適合赴大巨蛋看活動後留宿台北的 Cosmos CLUB 會員
-  - 適用條件：限平日、需票券、可累點、含早餐、贈接駁
-  valid_to: 2026.12.17
-  valid_note: 限平日
-  booking_url: https://www.book-secure.com/index.php?s=results&property=twtai17118&rate=2026TDPASS&advance=1-days&adults1=2&children1=0&locale=zh_Hant_HK
-  hashtags:
-  - 住房優惠
-  - 住房專案
-  - 訂房優惠
-  valid_from: 2026.08.11
-  category: 一般專案
-  room: Premier-Double
-  meal: buffet Breakfast
-  summary: 持2026年大巨蛋演唱會或賽事門票，於週一至週四入住可享官網價九折，含早餐、免費接駁艋舺及西門、柑仔鋪取用一次，不得與其他優惠併用。適合赴大巨蛋看活動後留宿台北的Cosmos CLUB會員。
-  tags:
-  - 限平日
-  - 需票券
-  - 可累點
-  - 含早餐
-  - 贈接駁
-  image: https://mediastore.hotelcontent.net/677c7df1d25bf26e04c0c139beb53021/79521cdea3eff83/3ed3666c1104ab7915f232218673bc6c.jpg
-- id: 2026-railway
-  name_zh: 雙鐵旅遊、低碳同行住房專案
-  name_en: ''
-  detail:
-  - 持台灣高鐵或台鐵票根入住可享 96 折，含早餐 Buffet 及旅艋舺、西門免費接駁服務，部分日期不適用。適合搭乘大眾運輸來台北旅遊、想順遊西門艋舺的旅客
-  - 適用條件：含早餐、憑票優惠、雙鐵限定、含接駁、不可併用
-  valid_to: 2026.12.18
-  valid_note: 雙鐵限定
-  booking_url: https://www.book-secure.com/index.php?s=results&property=twtai17118&rate=2026-railway&advance=1-days&adults1=2&children1=0&locale=zh_Hant_HK
-  hashtags:
-  - 住房優惠
-  - 住房專案
-  - 訂房優惠
-  valid_from: 2026.03.17
-  category: 環保專案
-  room: Luxury-Double
-  meal: buffet Breakfast
-  summary: 持台灣高鐵或台鐵票根入住可享96折，含早餐Buffet及旅艋舺、西門免費接駁服務，部分日期不適用。適合搭乘大眾運輸來台北旅遊、想順遊西門艋舺的旅客。
-  tags:
-  - 含早餐
-  - 憑票優惠
-  - 雙鐵限定
-  - 含接駁
-  - 不可併用
-  image: https://mediastore.hotelcontent.net/677c7df1d25bf26e04c0c139beb53021/79521cdea3eff83/f362630efb9961df29ef370e9d05a313.jpg
 - id: 2023-Cosmos-CLUB-Members-Only
   name_zh: Cosmos CLUB 會員專屬禮遇
   name_en: ''
