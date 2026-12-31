@@ -12,10 +12,10 @@ projects:
   name_zh: Cosmos CLUB 會員專屬禮遇
   name_en: ''
   detail:
-  - 須為 Cosmos CLUB 會員方可預訂，享 9 折優惠並含自助早餐，訂房時需填寫會員編號，無法出示會員資格者須補繳差額，適合已加入會員的回頭客
-  - 適用條件：含早餐、限會員、9 折優惠、會員專屬
+  - 限 Cosmos CLUB 會員預訂，享 9 折優惠並含自助早餐，訂房時須填入會員編號，無法出示資格者需補差價。適合已入會且常住天成旗下飯店的忠實會員
+  - 適用條件：含早餐、需會員、9 折優惠、會員專屬
   valid_to: 2027.06.30
-  valid_note: 限會員
+  valid_note: ''
   booking_url: https://www.book-secure.com/index.php?s=results&property=twtai17118&rate=2023-Cosmos-CLUB-Members-Only&advance=1-days&adults1=2&children1=0&locale=zh_Hant_HK
   hashtags:
   - 住房優惠
@@ -25,10 +25,10 @@ projects:
   category: 會員專案
   room: Premier-Double
   meal: buffet Breakfast
-  summary: 須為Cosmos CLUB會員方可預訂，享9折優惠並含自助早餐，訂房時需填寫會員編號，無法出示會員資格者須補繳差額，適合已加入會員的回頭客。
+  summary: 限Cosmos CLUB會員預訂，享9折優惠並含自助早餐，訂房時須填入會員編號，無法出示資格者需補差價。適合已入會且常住天成旗下飯店的忠實會員。
   tags:
   - 含早餐
-  - 限會員
+  - 需會員
   - 9 折優惠
   - 會員專屬
   image: https://mediastore.hotelcontent.net/677c7df1d25bf26e04c0c139beb53021/79521cdea3eff83/edee8dfe05cdc92c637c9ec737a5c409.jpg
@@ -36,7 +36,7 @@ projects:
   name_zh: 尊寵禮遇 Happy Hour 一泊二食住房優惠
   name_en: ''
   detail:
-  - 一泊二食方案，含隔日早餐及下午三點至五點的 Happy Hour 餐點（依房型人數贈送），春節期間 Happy Hour 地點與時段另有調整，適合想享受多重餐飲福利的旅客
+  - 一泊二食專案，含隔日早餐及下午茶 Happy Hour（15:00–17:00，依房型人數供應），春節期間供餐地點與時段另有調整。適合喜歡悠閒下午茶體驗、不想額外安排餐食的旅客
   - 適用條件：一泊二食、含早餐、Happy Hour、春節調整
   valid_to: 2027.06.30
   valid_note: ''
@@ -49,7 +49,7 @@ projects:
   category: 享樂專案
   room: Premier-Double
   meal: buffet Breakfast
-  summary: 一泊二食方案，含隔日早餐及下午三點至五點的 Happy Hour 餐點（依房型人數贈送），春節期間 Happy Hour 地點與時段另有調整，適合想享受多重餐飲福利的旅客。
+  summary: 一泊二食專案，含隔日早餐及下午茶Happy Hour（15:00–17:00，依房型人數供應），春節期間供餐地點與時段另有調整。適合喜歡悠閒下午茶體驗、不想額外安排餐食的旅客。
   tags:
   - 一泊二食
   - 含早餐
@@ -60,8 +60,8 @@ projects:
   name_zh: 官網優惠專案（不含早）
   name_en: ''
   detail:
-  - 不含早餐的官網優惠房價，含稅並附免費停車、健身房、無線網路及柑仔鋪取用，入住可享旅艋舺暨西門免費接駁（需提前登記），並贈送古蹟紙雕，適合自由安排早餐的旅客
-  - 適用條件：不含早餐、免費接駁、免費停車、贈品
+  - 不含早餐的官網優惠，入住可享免費接駁艋舺西門、健身房、柑仔鋪零食及古蹟紙雕贈品，並提供免費停車（車位有限）。適合想自由安排餐食、探索萬華周邊的旅客
+  - 適用條件：不含早餐、免費接駁、贈紀念品、免費停車
   valid_to: 2027.06.30
   valid_note: ''
   booking_url: https://www.book-secure.com/index.php?s=results&property=twtai17118&rate=Best-Available-Rate&advance=1-days&adults1=2&children1=0&locale=zh_Hant_HK
@@ -73,19 +73,19 @@ projects:
   category: 一般專案
   room: Premier-Double
   meal: ''
-  summary: 不含早餐的官網優惠房價，含稅並附免費停車、健身房、無線網路及柑仔鋪取用，入住可享旅艋舺暨西門免費接駁（需提前登記），並贈送古蹟紙雕，適合自由安排早餐的旅客。
+  summary: 不含早餐的官網優惠，入住可享免費接駁艋舺西門、健身房、柑仔鋪零食及古蹟紙雕贈品，並提供免費停車（車位有限）。適合想自由安排餐食、探索萬華周邊的旅客。
   tags:
   - 不含早餐
   - 免費接駁
+  - 贈紀念品
   - 免費停車
-  - 贈品
   image: https://mediastore.hotelcontent.net/677c7df1d25bf26e04c0c139beb53021/79521cdea3eff83/f3fb9a05e4e225781a8262bbcdb799db.jpg
 - id: Best-Available-Rate-With-BF
   name_zh: 官網優惠專案（含早餐）
   name_en: ''
   detail:
-  - 含稅且附自助早餐的官網優惠方案，同步提供免費停車、健身房、無線網路、柑仔鋪取用及旅艋舺暨西門接駁服務（需提前登記），並贈古蹟紙雕，適合希望一次包含早餐的旅客
-  - 適用條件：含早餐、免費接駁、免費停車、贈品
+  - 含自助早餐的官網優惠，同樣附贈免費接駁艋舺西門、健身房、柑仔鋪零食及古蹟紙雕，並提供免費停車（車位有限）。適合希望一併解決早餐並享有多項設施的旅客
+  - 適用條件：含早餐、免費接駁、贈紀念品、免費停車
   valid_to: 2027.06.30
   valid_note: ''
   booking_url: https://www.book-secure.com/index.php?s=results&property=twtai17118&rate=Best-Available-Rate-With-BF&advance=1-days&adults1=2&children1=0&locale=zh_Hant_HK
@@ -97,12 +97,12 @@ projects:
   category: 一般專案
   room: Premier-Double
   meal: buffet Breakfast
-  summary: 含稅且附自助早餐的官網優惠方案，同步提供免費停車、健身房、無線網路、柑仔鋪取用及旅艋舺暨西門接駁服務（需提前登記），並贈古蹟紙雕，適合希望一次包含早餐的旅客。
+  summary: 含自助早餐的官網優惠，同樣附贈免費接駁艋舺西門、健身房、柑仔鋪零食及古蹟紙雕，並提供免費停車（車位有限）。適合希望一併解決早餐並享有多項設施的旅客。
   tags:
   - 含早餐
   - 免費接駁
+  - 贈紀念品
   - 免費停車
-  - 贈品
   image: https://mediastore.hotelcontent.net/677c7df1d25bf26e04c0c139beb53021/79521cdea3eff83/5f618c767a9c08f9cbf7cf113773ba0f.jpg
 - id: Love-Our-Environment
   name_zh: 環保愛地球住房優惠（無障礙安心住房國人限定）
